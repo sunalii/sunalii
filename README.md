@@ -4,7 +4,7 @@
 [![wakatime](https://wakatime.com/badge/user/8469e1f6-1f8f-48ff-930c-d74351719259.svg)](https://wakatime.com/@8469e1f6-1f8f-48ff-930c-d74351719259)
 
 <!-- WakaTime: Heatmap on top, then Weekly Avg + All Langs side-by-side -->
-<table>
+<!-- <table>
   <tr>
     <td colspan="2" align="center">
       <img src="wakatime/heatmap.svg" alt="WakaTime Heatmap" height="260">
@@ -18,7 +18,7 @@
       <img src="wakatime/all_langs.svg" alt="WakaTime Top Languages (bar)" height="260">
     </td>
   </tr>
-</table>
+</table> -->
 
 **Holopin Badges:** <br>
 [![@sunalii's Holopin board](https://holopin.me/sunalii)](https://holopin.io/@sunalii)
